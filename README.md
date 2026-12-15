@@ -4,15 +4,15 @@
 [![rank](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/Totoiswanto23/kitchen-perfumery-54d32b3b/rank.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
 [![reward](https://make.fun/badge/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b/Totoiswanto23/kitchen-perfumery-54d32b3b/reward.svg)](https://make.fun/bounty/u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b)
 
-A short DIY perfume recipe inspired by La Vie Est Belle's public notes, written by `main.py` to `entry.txt`, for make.fun's "Kitchen Perfumery: An Inspired-by La Vie Est Belle Recipe" bounty.
+My entry for make.fun's "Kitchen Perfumery: An Inspired-by La Vie Est Belle Recipe" bounty: a short beginner DIY perfume recipe built only from the scent's public notes, with every ingredient weighed in grams.
 
-## Run it
+Running it is simple:
 
 ```sh
 python3 main.py
 ```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`).
+That writes the recipe to `entry.txt` inside `$MAKEFUN_OUTPUT_DIR`, which defaults to `/output`.
 
 ---
 
